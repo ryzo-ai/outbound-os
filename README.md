@@ -77,5 +77,5 @@ This is the actual pipeline we run — not a demo. We publish it because good GT
 
 ## About
 
-Built by Ryzo — the AI-native GTM & RevOps agency. This is the real OutboundOS
+Built by [Ryzo AI Workflows](https://ryzo.nl), for B2B teams. This is the real OutboundOS
 pipeline we run for clients, genericized for open use. MIT licensed.
