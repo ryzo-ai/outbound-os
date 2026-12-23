@@ -193,7 +193,7 @@ This creates a feedback loop: review findings improve the generation instruction
 
 ## Quality Standards
 
-- **Be specific, not vague**: "This feels generic" is useless feedback. "The phrase 'streamline your operations' appears in 40% of cold emails according to Lavender data; replace with a specific operation they're struggling with" is useful.
+- **Be specific, not vague**: "This feels generic" is useless feedback. "The phrase 'streamline your operations' could be in anyone's cold email; replace with a specific operation they're struggling with" is useful.
 - **Back up opinions with evidence**: If the persona simulator says "they wouldn't care about this problem," cite what they DO care about based on their public content.
 - **Preserve what works**: Don't rewrite emails that are working. If Layer 1 says REPLY but Layer 2 flags a minor voice mismatch, suggest a tweak, not a rewrite.
 - **Honest verdicts**: If an email should be killed, say so. Polishing a bad angle wastes everyone's time.
